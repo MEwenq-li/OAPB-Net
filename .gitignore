@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+outputs/
+*.pth
+*.pkl
+outputs/**/*.csv
+KLTDataset/data/**
+!KLTDataset/data/
+/KLTDataset
